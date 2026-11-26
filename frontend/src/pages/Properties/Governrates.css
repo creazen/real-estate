@@ -1,0 +1,359 @@
+/* =========================================
+   Governorates Page
+========================================= */
+
+.governorates-page {
+    padding: 32px;
+    direction: inherit;
+}
+
+/* Header */
+.governorates-header {
+    margin-bottom: 30px;
+}
+
+.governorates-header span,
+.governorates-list-header span {
+    display: block;
+    margin-bottom: 8px;
+    color: #6b7280;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+}
+
+.governorates-header h1 {
+    margin: 0;
+    color: #111827;
+    font-size: 32px;
+    font-weight: 600;
+}
+
+.governorates-header p {
+    margin: 8px 0 0;
+    color: #6b7280;
+    font-size: 14px;
+}
+
+
+/* Content */
+.governorates-content {
+    display: grid;
+    grid-template-columns: 380px 1fr;
+    gap: 24px;
+}
+
+
+/* Cards */
+.governorates-add-card,
+.governorates-list-card {
+    padding: 28px;
+    background: #ffffff;
+    border: 1px solid #e5e7eb;
+    border-radius: 14px;
+}
+
+.governorates-add-card h2,
+.governorates-list-header h2 {
+    margin: 0;
+    color: #111827;
+    font-size: 20px;
+    font-weight: 600;
+}
+
+
+/* Add Form */
+.governorates-add-form {
+    margin-top: 28px;
+}
+
+.governorates-field {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.governorates-field label {
+    color: #374151;
+    font-size: 13px;
+    font-weight: 500;
+}
+
+.governorates-field input {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 12px 14px;
+    background: #ffffff;
+    border: 1px solid #d1d5db;
+    border-radius: 8px;
+    color: #111827;
+    font-family: inherit;
+    font-size: 14px;
+    outline: none;
+
+    transition:
+        border-color 0.2s ease,
+        box-shadow 0.2s ease;
+}
+
+.governorates-field input::placeholder {
+    color: #9ca3af;
+}
+
+.governorates-field input:focus {
+    border-color: #111827;
+
+    box-shadow:
+        0 0 0 3px rgba(17, 24, 39, 0.08);
+}
+
+.governorates-field input:disabled {
+    background: #f9fafb;
+    cursor: not-allowed;
+}
+
+
+/* Add Button */
+.governorates-add-form button {
+    width: 100%;
+    margin-top: 16px;
+    padding: 12px 18px;
+
+    border: 1px solid #111827;
+    border-radius: 8px;
+
+    background: #111827;
+    color: #ffffff;
+
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: 500;
+
+    cursor: pointer;
+
+    transition:
+        background 0.2s ease,
+        border-color 0.2s ease,
+        transform 0.2s ease;
+}
+
+.governorates-add-form button:hover:not(:disabled) {
+    background: #1f2937;
+    border-color: #1f2937;
+    transform: translateY(-1px);
+}
+
+.governorates-add-form button:active:not(:disabled) {
+    transform: translateY(0);
+}
+
+.governorates-add-form button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+
+/* List Header */
+.governorates-list-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 20px;
+
+    padding-bottom: 20px;
+
+    border-bottom: 1px solid #e5e7eb;
+}
+
+.governorates-list-header strong {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    min-width: 36px;
+    height: 36px;
+
+    padding: 0 10px;
+    box-sizing: border-box;
+
+    border: 1px solid #e5e7eb;
+    border-radius: 8px;
+
+    color: #111827;
+    font-size: 14px;
+}
+
+
+/* List */
+.governorates-list {
+    display: flex;
+    flex-direction: column;
+}
+
+.governorate-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    min-height: 56px;
+    padding: 0 4px;
+
+    border-bottom: 1px solid #f0f1f3;
+
+    gap: 16px;
+}
+
+.governorate-item:last-child {
+    border-bottom: none;
+}
+
+.governorate-item span {
+    color: #1f2937;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+
+/* Delete Button */
+.governorate-delete-button {
+    flex-shrink: 0;
+
+    padding: 7px 12px;
+
+    border: 1px solid #fecaca;
+    border-radius: 7px;
+
+    background: #ffffff;
+    color: #b91c1c;
+
+    font-family: inherit;
+    font-size: 12px;
+    font-weight: 500;
+
+    cursor: pointer;
+
+    transition:
+        background 0.2s ease,
+        border-color 0.2s ease;
+}
+.governorate-delete-button:hover:not(:disabled) {
+    background: #fef2f2;
+    border-color: #fca5a5;
+}
+
+.governorate-delete-button:active:not(:disabled) {
+    background: #fee2e2;
+}
+
+.governorate-delete-button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+
+/* States */
+.governorates-state {
+    padding: 50px 20px;
+
+    text-align: center;
+
+    color: #6b7280;
+    font-size: 14px;
+}
+
+
+/* Messages */
+.governorates-error,
+.governorates-success {
+    margin: 18px 0;
+    padding: 12px 14px;
+
+    border-radius: 8px;
+
+    font-size: 13px;
+}
+
+.governorates-error {
+    background: #fef2f2;
+    border: 1px solid #fecaca;
+    color: #991b1b;
+}
+
+.governorates-success {
+    background: #f0fdf4;
+    border: 1px solid #bbf7d0;
+    color: #166534;
+}
+
+
+/* RTL */
+[dir="rtl"] .governorates-page {
+    direction: rtl;
+}
+
+[dir="rtl"] .governorates-header,
+[dir="rtl"] .governorates-list-header,
+[dir="rtl"] .governorates-add-card,
+[dir="rtl"] .governorates-list-card {
+    text-align: right;
+}
+
+[dir="rtl"] .governorates-field input {
+    text-align: right;
+}
+
+[dir="rtl"] .governorates-list-header {
+    flex-direction: row;
+}
+
+
+/* Responsive - Tablet */
+@media (max-width: 900px) {
+
+    .governorates-content {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+/* Responsive - Mobile */
+@media (max-width: 600px) {
+
+    .governorates-page {
+        padding: 20px;
+    }
+
+    .governorates-add-card,
+    .governorates-list-card {
+        padding: 20px;
+    }
+
+    .governorates-header h1 {
+        font-size: 26px;
+    }
+
+    .governorates-add-card h2,
+    .governorates-list-header h2 {
+        font-size: 18px;
+    }
+
+    .governorates-list-header {
+        gap: 12px;
+    }
+
+    .governorates-list-header strong {
+        min-width: 34px;
+        height: 34px;
+    }
+
+    .governorate-item {
+        min-height: 60px;
+    }
+
+    .governorate-delete-button {
+        padding: 6px 10px;
+        font-size: 11px;
+    }
+}

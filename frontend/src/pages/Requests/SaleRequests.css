@@ -1,0 +1,419 @@
+/* =========================================
+   Sale Requests
+========================================= */
+
+.sale-requests-page {
+    width: 100%;
+    min-height: 100%;
+    padding: 32px;
+    box-sizing: border-box;
+    color: #1f2937;
+}
+
+.sale-requests-header {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 24px;
+    margin-bottom: 32px;
+}
+
+.sale-requests-header > div:first-child {
+    flex: 1;
+}
+
+.sale-requests-header > div:first-child > span {
+    display: block;
+    margin-bottom: 8px;
+    font-size: 13px;
+    font-weight: 700;
+    color: #6b7280;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+}
+
+.sale-requests-header h1 {
+    margin: 0;
+    font-size: 30px;
+    line-height: 1.2;
+    font-weight: 700;
+    color: #111827;
+}
+
+.sale-requests-header p {
+    margin: 10px 0 0;
+    max-width: 650px;
+    font-size: 14px;
+    line-height: 1.7;
+    color: #6b7280;
+}
+
+
+/* =========================================
+   Requests Count
+========================================= */
+
+.sale-requests-count {
+    min-width: 150px;
+    padding: 18px 22px;
+    border: 1px solid #e5e7eb;
+    border-radius: 12px;
+    background: #ffffff;
+    text-align: center;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.04);
+}
+
+.sale-requests-count strong {
+    display: block;
+    font-size: 28px;
+    line-height: 1;
+    font-weight: 700;
+    color: #111827;
+}
+
+.sale-requests-count span {
+    display: block;
+    margin-top: 8px;
+    font-size: 12px;
+    color: #6b7280;
+}
+
+
+/* =========================================
+   Requests List
+========================================= */
+
+.sale-requests-list {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+}
+
+
+/* =========================================
+   Request Card
+========================================= */
+
+.sale-request-card {
+    overflow: hidden;
+    border: 1px solid #e5e7eb;
+    border-radius: 14px;
+    background: #ffffff;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.04);
+    transition:
+        transform 0.2s ease,
+        box-shadow 0.2s ease,
+        border-color 0.2s ease;
+}
+
+.sale-request-card:hover {
+    border-color: #d1d5db;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.07);
+    transform: translateY(-2px);
+}
+
+
+/* =========================================
+   Card Header
+========================================= */
+
+.sale-request-card-header {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 16px;
+    padding: 22px;
+    border-bottom: 1px solid #f0f0f0;
+}
+
+.sale-request-number {
+    display: block;
+    margin-bottom: 7px;
+    font-size: 12px;
+    font-weight: 600;
+    color: #6b7280;
+}
+
+.sale-request-card-header h2 {
+    margin: 0;
+    font-size: 19px;
+    line-height: 1.4;
+    font-weight: 700;
+    color: #111827;
+    word-break: break-word;
+}
+
+
+/* =========================================
+   Status
+========================================= */
+
+.sale-request-status {
+    flex-shrink: 0;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 30px;
+    padding: 5px 11px;
+    border-radius: 999px;
+    font-size: 12px;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+.sale-request-status-new {
+    color: #1d4ed8;
+    background: #eff6ff;
+}
+
+.sale-request-status-contacted {
+    color: #92400e;
+    background: #fffbeb;
+}
+
+.sale-request-status-closed {
+    color: #166534;
+    background: #f0fdf4;
+}
+
+
+/* =========================================
+   Card Body
+========================================= */
+
+.sale-request-card-body {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+    padding: 22px;
+}
+
+.sale-request-info {
+    min-width: 0;
+}
+
+.sale-request-info span {
+    display: block;
+    margin-bottom: 6px;
+    font-size: 12px;
+    font-weight: 600;
+    color: #9ca3af;
+}
+
+.sale-request-info strong {
+    display: block;
+    font-size: 14px;
+    line-height: 1.5;
+    font-weight: 600;
+    color: #374151;
+    overflow-wrap: anywhere;
+}
+/* =========================================
+   Card Footer
+========================================= */
+
+.sale-request-card-footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    padding: 16px 22px;
+    border-top: 1px solid #f0f0f0;
+    background: #fafafa;
+}
+
+.sale-request-assigned {
+    min-width: 0;
+}
+
+.sale-request-assigned span {
+    display: block;
+    margin-bottom: 5px;
+    font-size: 11px;
+    font-weight: 600;
+    color: #9ca3af;
+}
+
+.sale-request-assigned strong {
+    display: block;
+    font-size: 13px;
+    font-weight: 600;
+    color: #374151;
+    overflow-wrap: anywhere;
+}
+
+
+/* =========================================
+   Details Button
+========================================= */
+
+.sale-request-details {
+    flex-shrink: 0;
+    border: 0;
+    border-radius: 8px;
+    padding: 9px 14px;
+    background: #111827;
+    color: #ffffff;
+    font-family: inherit;
+    font-size: 12px;
+    font-weight: 600;
+    cursor: pointer;
+    transition:
+        background 0.2s ease,
+        transform 0.2s ease;
+}
+
+.sale-request-details:hover {
+    background: #1f2937;
+    transform: translateY(-1px);
+}
+
+.sale-request-details:focus-visible {
+    outline: 2px solid #111827;
+    outline-offset: 2px;
+}
+
+
+/* =========================================
+   Loading / Error / Empty
+========================================= */
+
+.sale-requests-loading,
+.sale-requests-error,
+.sale-requests-empty {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.sale-requests-loading {
+    min-height: 300px;
+    color: #6b7280;
+    font-size: 14px;
+}
+
+.sale-requests-error {
+    min-height: 180px;
+    padding: 24px;
+    border: 1px solid #fecaca;
+    border-radius: 12px;
+    background: #fef2f2;
+    color: #b91c1c;
+    font-size: 14px;
+}
+
+.sale-requests-empty {
+    min-height: 300px;
+    flex-direction: column;
+    padding: 40px 24px;
+    border: 1px dashed #d1d5db;
+    border-radius: 14px;
+    background: #ffffff;
+}
+
+.sale-requests-empty h2 {
+    margin: 0;
+    font-size: 20px;
+    color: #374151;
+}
+
+.sale-requests-empty p {
+    max-width: 500px;
+    margin: 10px 0 0;
+    font-size: 14px;
+    line-height: 1.7;
+    color: #6b7280;
+}
+
+
+/* =========================================
+   RTL / LTR
+========================================= */
+
+.sale-requests-page {
+    direction: inherit;
+}
+
+html[dir="rtl"] .sale-requests-header,
+html[dir="rtl"] .sale-request-card-header,
+html[dir="rtl"] .sale-request-card-footer {
+    text-align: right;
+}
+
+html[dir="ltr"] .sale-requests-header,
+html[dir="ltr"] .sale-request-card-header,
+html[dir="ltr"] .sale-request-card-footer {
+    text-align: left;
+}
+
+html[dir="rtl"] .sale-requests-count {
+    text-align: center;
+}
+
+html[dir="rtl"] .sale-request-status {
+    direction: rtl;
+}
+
+html[dir="rtl"] .sale-request-details {
+    direction: rtl;
+}
+
+
+/* =========================================
+   Responsive
+========================================= */
+
+@media (max-width: 1000px) {
+    .sale-requests-list {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 768px) {
+    .sale-requests-page {
+        padding: 24px 18px;
+    }
+
+    .sale-requests-header {
+        flex-direction: column;
+    }
+
+    .sale-requests-count {
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    .sale-request-card-body {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+@media (max-width: 560px) {
+    .sale-requests-page {
+        padding: 18px 14px;
+    }
+
+    .sale-requests-header h1 {
+        font-size: 24px;
+    }
+
+    .sale-request-card-header {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .sale-request-card-body {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+
+    .sale-request-card-footer {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .sale-request-details {
+        width: 100%;
+    }
+}

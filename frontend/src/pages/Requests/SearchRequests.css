@@ -1,0 +1,541 @@
+/* ==========================================
+   Search Requests Page
+========================================== */
+
+.search-requests-page {
+  width: 100%;
+  min-height: 100%;
+  padding: 40px;
+
+  box-sizing: border-box;
+}
+
+
+/* ==========================================
+   Header
+========================================== */
+
+.search-requests-header {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+
+  gap: 30px;
+  margin-bottom: 35px;
+}
+
+.search-requests-header > div:first-child > span {
+  display: block;
+
+  margin-bottom: 8px;
+
+  color: #8a8a8a;
+  font-size: 12px;
+  font-weight: 600;
+
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+}
+
+.search-requests-header h1 {
+  margin: 0;
+
+  color: #181818;
+  font-size: 34px;
+  font-weight: 600;
+  line-height: 1.2;
+}
+
+.search-requests-header p {
+  max-width: 650px;
+
+  margin: 12px 0 0;
+
+  color: #777;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+
+/* ==========================================
+   Count
+========================================== */
+
+.search-requests-count {
+  min-width: 140px;
+
+  padding: 18px 22px;
+
+  border: 1px solid #e7e7e7;
+
+  background: #fff;
+
+  text-align: center;
+
+  box-sizing: border-box;
+}
+
+.search-requests-count strong {
+  display: block;
+
+  color: #181818;
+  font-size: 28px;
+  font-weight: 600;
+  line-height: 1;
+}
+
+.search-requests-count span {
+  display: block;
+
+  margin-top: 8px;
+
+  color: #888;
+  font-size: 11px;
+  font-weight: 600;
+
+  letter-spacing: 0.8px;
+  text-transform: uppercase;
+}
+
+
+/* ==========================================
+   Requests List
+========================================== */
+
+.search-requests-list {
+  display: flex;
+  flex-direction: column;
+
+  gap: 18px;
+}
+
+
+/* ==========================================
+   Request Card
+========================================== */
+
+.search-request-card {
+  overflow: hidden;
+
+  border: 1px solid #e7e7e7;
+
+  background: #fff;
+
+  transition:
+    border-color 0.2s ease,
+    box-shadow 0.2s ease,
+    transform 0.2s ease;
+}
+
+.search-request-card:hover {
+  border-color: #d8d8d8;
+
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.05);
+
+  transform: translateY(-2px);
+}
+
+
+/* ==========================================
+   Card Header
+========================================== */
+
+.search-request-card-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+
+  gap: 20px;
+
+  padding: 24px 26px;
+
+  border-bottom: 1px solid #eeeeee;
+}
+
+.search-request-number {
+  display: block;
+
+  margin-bottom: 7px;
+
+  color: #999;
+  font-size: 11px;
+  font-weight: 600;
+
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.search-request-card-header h2 {
+  margin: 0;
+
+  color: #1b1b1b;
+  font-size: 21px;
+  font-weight: 600;
+}
+
+
+/* ==========================================
+   Status
+========================================== */
+
+.search-request-status {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  min-width: 78px;
+
+  padding: 7px 12px;
+
+  border-radius: 999px;
+
+  font-size: 11px;
+  font-weight: 600;
+
+  letter-spacing: 0.5px;
+  text-transform: capitalize;
+
+  white-space: nowrap;
+}
+
+.search-request-status-new {
+  background: #eef5ff;
+  color: #3568a8;
+}
+
+.search-request-status-contacted {
+  background: #fff5df;
+  color: #9a6a16;
+}
+
+.search-request-status-closed {
+  background: #edf7ef;
+  color: #3f7c4c;
+}
+
+
+/* ==========================================
+   Card Body
+========================================== */
+
+.search-request-card-body {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+
+  border-bottom: 1px solid #eeeeee;
+}
+
+.search-request-info {
+  min-width: 0;
+
+  padding: 22px 24px;
+
+  border-right: 1px solid #eeeeee;
+}
+
+.search-request-info:last-child {
+  border-right: none;
+}
+
+.search-request-info span {
+  display: block;
+
+  margin-bottom: 8px;
+
+  color: #999;
+  font-size: 11px;
+  font-weight: 600;
+
+  letter-spacing: 0.7px;
+  text-transform: uppercase;
+}
+
+.search-request-info strong {
+  display: block;
+
+  overflow: hidden;
+
+  color: #252525;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.5;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+
+/* ==========================================
+   Card Footer
+========================================== */
+
+.search-request-card-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  gap: 20px;
+
+  padding: 18px 26px;
+}
+
+.search-request-assigned span {
+  display: block;
+
+  margin-bottom: 5px;
+
+  color: #999;
+  font-size: 10px;
+  font-weight: 600;
+
+  letter-spacing: 0.8px;
+  text-transform: uppercase;
+}
+
+.search-request-assigned strong {
+  color: #333;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.search-request-details {
+  padding: 10px 18px;
+
+  border: 1px solid #202020;
+
+  background: #202020;
+
+  color: #fff;
+
+  cursor: pointer;
+
+  font-size: 12px;
+  font-weight: 600;
+
+  transition:
+    background 0.2s ease,
+    color 0.2s ease,
+    border-color 0.2s ease;
+}
+
+.search-request-details:hover {
+  border-color: #444;
+
+  background: #444;
+}
+
+
+/* ==========================================
+   Empty State
+========================================== */
+
+.search-requests-empty {
+  padding: 80px 30px;
+
+  border: 1px solid #e7e7e7;
+
+  background: #fff;
+
+  text-align: center;
+}
+
+.search-requests-empty h2 {
+  margin: 0 0 10px;
+
+  color: #222;
+  font-size: 22px;
+  font-weight: 600;
+}
+
+.search-requests-empty p {
+  margin: 0;
+
+  color: #888;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+
+/* ==========================================
+   Loading / Error
+========================================== */
+
+.search-requests-loading,
+.search-requests-error {
+  padding: 70px 30px;
+
+  border: 1px solid #e7e7e7;
+
+  background: #fff;
+
+  text-align: center;
+
+  color: #777;
+  font-size: 14px;
+}
+
+.search-requests-error {
+  color: #a33d3d;
+}
+
+
+/* ==========================================
+   RTL / LTR
+========================================== */
+
+[dir="rtl"] .search-requests-page {
+  direction: rtl;
+}
+
+[dir="ltr"] .search-requests-page {
+  direction: ltr;
+}
+
+
+/* ==========================================
+   RTL
+========================================== */
+
+[dir="rtl"] .search-requests-header,
+[dir="rtl"] .search-request-card-header,
+[dir="rtl"] .search-request-card-body,
+[dir="rtl"] .search-request-card-footer {
+  text-align: right;
+}
+
+[dir="rtl"] .search-request-info {
+  border-right: none;
+  border-left: 1px solid #eeeeee;
+}
+
+[dir="rtl"] .search-request-info:last-child {
+  border-left: none;
+}
+
+
+/* ==========================================
+   Responsive - Tablet
+========================================== */
+
+@media (max-width: 1000px) {
+  .search-requests-page {
+    padding: 30px;
+  }
+
+  .search-request-card-body {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .search-request-info:nth-child(2) {
+    border-right: none;
+  }
+
+  .search-request-info:nth-child(-n + 2) {
+    border-bottom: 1px solid #eeeeee;
+  }
+
+  [dir="rtl"] .search-request-info:nth-child(2) {
+    border-right: none;
+    border-left: none;
+  }
+
+  [dir="rtl"] .search-request-info:nth-child(-n + 2) {
+    border-bottom: 1px solid #eeeeee;
+  }
+}
+
+
+/* ==========================================
+   Responsive - Mobile
+========================================== */
+
+@media (max-width: 700px) {
+  .search-requests-page {
+    padding: 24px 18px;
+  }
+
+  .search-requests-header {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .search-requests-header h1 {
+    font-size: 28px;
+  }
+
+  .search-requests-count {
+    width: 100%;
+  }
+
+  .search-request-card-header {
+    padding: 20px;
+  }
+
+  .search-request-card-body {
+    grid-template-columns: 1fr;
+  }
+
+  .search-request-info {
+    border-right: none;
+    border-bottom: 1px solid #eeeeee;
+  }
+
+  .search-request-info:last-child {
+    border-bottom: none;
+  }
+
+  [dir="rtl"] .search-request-info {
+    border-right: none;
+    border-left: none;
+  }
+
+  [dir="rtl"] .search-request-info:last-child {
+    border-bottom: none;
+  }
+
+  .search-request-card-footer {
+    align-items: flex-start;
+    flex-direction: column;
+
+    padding: 18px 20px;
+  }
+
+  .search-request-details {
+    width: 100%;
+  }
+}
+/* ==========================================
+   Responsive - Small Mobile
+========================================== */
+
+@media (max-width: 480px) {
+  .search-requests-page {
+    padding: 18px 14px;
+  }
+
+  .search-requests-header h1 {
+    font-size: 24px;
+  }
+
+  .search-request-card-header {
+    align-items: flex-start;
+    flex-direction: column;
+
+    gap: 14px;
+  }
+
+  .search-request-status {
+    align-self: flex-start;
+  }
+
+  .search-request-card-header h2 {
+    font-size: 19px;
+  }
+
+  .search-request-info {
+    padding: 18px 20px;
+  }
+
+  .search-request-card-footer {
+    padding: 18px 20px;
+  }
+}

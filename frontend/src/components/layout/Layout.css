@@ -1,0 +1,80 @@
+/* ==========================================
+   App Layout
+   ========================================== */
+
+.app-layout {
+    min-height: 100vh;
+    width: 100%;
+
+    box-sizing: border-box;
+}
+
+/* ==========================================
+   Main Area
+   ========================================== */
+
+.layout-main {
+    min-height: 100vh;
+    width: calc(100% - 250px);
+
+    margin-left: 250px;
+
+    box-sizing: border-box;
+
+    transition:
+        width 0.25s ease,
+        margin-left 0.25s ease;
+}
+
+/* ==========================================
+   Sidebar Closed
+   ========================================== */
+
+.app-layout.sidebar-closed .layout-main {
+    width: 100%;
+    margin-left: 0;
+}
+
+/* ==========================================
+   RTL
+   ========================================== */
+
+[dir="rtl"] .layout-main {
+    margin-left: 0;
+    margin-right: 250px;
+
+    transition:
+        width 0.25s ease,
+        margin-right 0.25s ease;
+}
+
+[dir="rtl"] .app-layout.sidebar-closed .layout-main {
+    margin-right: 0;
+}
+
+/* ==========================================
+   Page Content
+   ========================================== */
+
+.page-content {
+    width: 100%;
+    min-height: calc(100vh - 80px);
+
+    box-sizing: border-box;
+}
+
+/* ==========================================
+   Mobile
+   ========================================== */
+
+@media (max-width: 700px) {
+    .layout-main,
+    .app-layout.sidebar-closed .layout-main,
+    [dir="rtl"] .layout-main,
+    [dir="rtl"] .app-layout.sidebar-closed .layout-main {
+        width: 100%;
+
+        margin-left: 0;
+        margin-right: 0;
+    }
+}

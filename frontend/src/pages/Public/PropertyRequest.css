@@ -1,0 +1,625 @@
+.public-property-request-page {
+    width: 100%;
+    color: #123c2a;
+}
+
+.public-property-request-container {
+    width: min(900px, 92%);
+    margin: 0 auto;
+    padding: 60px 0 100px;
+}
+
+
+/* ==========================================
+   Back
+========================================== */
+
+.public-property-request-back {
+    display: inline-flex;
+    align-items: center;
+
+    margin-bottom: 35px;
+
+    color: #718078;
+
+    font-size: 13px;
+    font-weight: 600;
+
+    text-decoration: none;
+
+    transition: color 0.2s ease;
+}
+
+.public-property-request-back::before {
+    content: "←";
+
+    margin-inline-end: 8px;
+
+    font-size: 16px;
+}
+
+.public-property-request-back:hover {
+    color: #064c25;
+}
+
+
+/* ==========================================
+   Header
+========================================== */
+
+.public-property-request-header {
+    margin-bottom: 35px;
+}
+
+.public-property-request-header > span {
+    display: inline-block;
+
+    margin-bottom: 12px;
+
+    color: #718078;
+
+    font-size: 10px;
+    font-weight: 600;
+
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+}
+
+.public-property-request-header h1 {
+    margin: 0 0 15px;
+
+    color: #064c25;
+
+    font-size: clamp(38px, 5vw, 54px);
+    font-weight: 500;
+
+    line-height: 1.05;
+
+    letter-spacing: -0.04em;
+}
+
+.public-property-request-header p {
+    max-width: 620px;
+
+    margin: 0;
+
+    color: #68766e;
+
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+
+/* ==========================================
+   Property Summary
+========================================== */
+
+.public-property-request-property {
+    margin-bottom: 25px;
+
+    padding: 28px 30px;
+
+    background: #eef3ec;
+
+    border: 1px solid #dce6dc;
+    border-radius: 8px;
+}
+
+.public-property-request-property h2 {
+    margin: 0 0 7px;
+
+    color: #064c25;
+
+    font-size: 24px;
+    font-weight: 500;
+}
+
+.public-property-request-property > p {
+    margin: 0 0 22px;
+
+    color: #718078;
+
+    font-size: 13px;
+}
+
+.public-property-request-property-meta {
+    display: grid;
+
+    grid-template-columns:
+        repeat(2, minmax(0, 1fr));
+
+    gap: 20px;
+
+    padding-top: 18px;
+
+    border-top: 1px solid #d8e2d8;
+}
+
+.public-property-request-property-meta div {
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 6px;
+}
+
+.public-property-request-property-meta span {
+    color: #7f8d84;
+
+    font-size: 11px;
+    font-weight: 600;
+}
+
+.public-property-request-property-meta strong {
+    color: #064c25;
+
+    font-size: 16px;
+    font-weight: 700;
+}
+
+
+/* ==========================================
+   Form Wrapper
+========================================== */
+
+.public-property-request-form-wrapper {
+    padding: 35px;
+
+    background: #ffffff;
+
+    border: 1px solid #e2e8e1;
+    border-radius: 8px;
+}
+
+.public-property-request-form-wrapper h2 {
+    margin: 0 0 9px;
+
+    color: #064c25;
+
+    font-size: 27px;
+    font-weight: 500;
+
+    letter-spacing: -0.025em;
+}
+
+.public-property-request-form-wrapper > p {
+    margin: 0 0 30px;
+
+    color: #7a877f;
+
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+
+/* ==========================================
+   Form
+========================================== */
+
+.public-property-request-form {
+    display: grid;
+
+    grid-template-columns:
+        repeat(2, minmax(0, 1fr));
+
+    gap: 22px;
+}
+
+.public-property-request-field {
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 8px;
+}
+
+.public-property-request-field label {
+    color: #526259;
+
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.public-property-request-field input {
+    width: 100%;
+
+    box-sizing: border-box;
+
+    min-height: 46px;
+
+    padding: 13px 14px;
+
+    background: #fbfcfa;
+
+    border: 1px solid #d8e0d9;
+    border-radius: 6px;
+
+    color: #183d2c;
+
+    font-family: inherit;
+    font-size: 14px;
+
+    transition:
+        border-color 0.2s ease,
+        background 0.2s ease,
+        box-shadow 0.2s ease;
+}
+
+.public-property-request-field input:focus {
+    outline: none;
+
+    background: #ffffff;
+
+    border-color: #064c25;
+
+    box-shadow:
+        0 0 0 3px rgba(6, 76, 37, 0.07);
+}
+.public-property-request-field input::placeholder {
+    color: #9aa59e;
+
+    opacity: 1;
+}
+
+
+/* ==========================================
+   Submit Error
+========================================== */
+
+.public-property-request-submit-error {
+    grid-column: 1 / -1;
+
+    padding: 14px 16px;
+
+    background: #f8eeee;
+
+    border: 1px solid #ead0d0;
+    border-radius: 6px;
+
+    color: #9a3d3d;
+
+    font-size: 13px;
+
+    line-height: 1.6;
+}
+
+
+/* ==========================================
+   Submit
+========================================== */
+
+.public-property-request-submit {
+    grid-column: 1 / -1;
+
+    width: 100%;
+
+    min-height: 50px;
+
+    padding: 13px 20px;
+
+    background: #064c25;
+
+    border: 1px solid #064c25;
+    border-radius: 6px;
+
+    color: #ffffff;
+
+    font-family: inherit;
+
+    font-size: 14px;
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition:
+        background 0.2s ease,
+        border-color 0.2s ease,
+        transform 0.2s ease;
+}
+
+.public-property-request-submit:hover:not(:disabled) {
+    background: #053d1e;
+
+    border-color: #053d1e;
+
+    transform: translateY(-1px);
+}
+
+.public-property-request-submit:focus-visible {
+    outline: 2px solid #064c25;
+    outline-offset: 3px;
+}
+
+.public-property-request-submit:disabled {
+    opacity: 0.6;
+
+    cursor: not-allowed;
+}
+
+
+/* ==========================================
+   Loading
+========================================== */
+
+.public-property-request-loading {
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    min-height: 350px;
+
+    width: min(900px, 92%);
+    margin: 60px auto;
+
+    padding: 30px;
+
+    box-sizing: border-box;
+
+    background: #ffffff;
+
+    border: 1px solid #e2e8e1;
+    border-radius: 8px;
+
+    color: #87958c;
+
+    font-size: 14px;
+}
+
+
+/* ==========================================
+   Error
+========================================== */
+
+.public-property-request-error {
+    width: min(900px, 92%);
+    margin: 60px auto;
+
+    box-sizing: border-box;
+
+    padding: 16px 18px;
+
+    background: #f8eeee;
+
+    border: 1px solid #ead0d0;
+    border-radius: 7px;
+
+    color: #9a3d3d;
+
+    font-size: 14px;
+
+    text-align: center;
+}
+
+
+/* ==========================================
+   Success
+========================================== */
+
+.public-property-request-success {
+    padding: 60px 45px;
+
+    background: #ffffff;
+
+    border: 1px solid #e2e8e1;
+    border-radius: 8px;
+
+    text-align: center;
+}
+
+.public-property-request-success-icon {
+    width: 52px;
+    height: 52px;
+
+    margin: 0 auto 20px;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    background: #eef3ec;
+
+    border: 1px solid #d7e4d8;
+    border-radius: 50%;
+
+    color: #064c25;
+
+    font-size: 22px;
+    font-weight: 600;
+}
+
+.public-property-request-success > span {
+    display: block;
+
+    margin-bottom: 12px;
+
+    color: #718078;
+
+    font-size: 10px;
+    font-weight: 600;
+
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+}
+
+.public-property-request-success h1 {
+    max-width: 650px;
+
+    margin: 0 auto 16px;
+
+    color: #064c25;
+
+    font-size: clamp(30px, 4vw, 42px);
+    font-weight: 500;
+
+    line-height: 1.15;
+
+    letter-spacing: -0.03em;
+}
+
+.public-property-request-success p {
+    max-width: 600px;
+
+    margin: 0 auto;
+
+    color: #68766e;
+
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.public-property-request-success-actions {
+    display: flex;
+
+    justify-content: center;
+
+    gap: 12px;
+
+    margin-top: 30px;
+}
+
+.public-property-request-success-primary,
+.public-property-request-success-secondary {
+    display: inline-flex;
+
+    align-items: center;
+    justify-content: center;
+
+    min-height: 44px;
+
+    padding: 0 20px;
+
+    border-radius: 6px;
+
+    font-size: 13px;
+    font-weight: 600;
+
+    text-decoration: none;
+
+    transition:
+        background 0.2s ease,
+        border-color 0.2s ease,
+        transform 0.2s ease;
+}
+
+.public-property-request-success-primary {
+    background: #064c25;
+
+    border: 1px solid #064c25;
+
+    color: #ffffff;
+}
+.public-property-request-success-primary:hover {
+    background: #053d1e;
+
+    border-color: #053d1e;
+
+    transform: translateY(-1px);
+}
+
+.public-property-request-success-secondary {
+    background: transparent;
+
+    border: 1px solid #c8d3ca;
+
+    color: #064c25;
+}
+
+.public-property-request-success-secondary:hover {
+    background: #f4f7f3;
+
+    border-color: #064c25;
+}
+
+
+/* ==========================================
+   RTL
+========================================== */
+
+[dir="rtl"] .public-property-request-page {
+    direction: rtl;
+}
+
+[dir="rtl"] .public-property-request-back::before {
+    content: "→";
+}
+
+[dir="rtl"] .public-property-request-form-wrapper,
+[dir="rtl"] .public-property-request-property {
+    text-align: right;
+}
+
+
+/* ==========================================
+   Tablet
+========================================== */
+
+@media (max-width: 700px) {
+
+    .public-property-request-container {
+        width: 88%;
+
+        padding: 45px 0 75px;
+    }
+
+    .public-property-request-form {
+        grid-template-columns: 1fr;
+    }
+
+    .public-property-request-form-wrapper {
+        padding: 28px 24px;
+    }
+
+    .public-property-request-success {
+        padding: 45px 25px;
+    }
+
+}
+
+
+/* ==========================================
+   Mobile
+========================================== */
+
+@media (max-width: 480px) {
+
+    .public-property-request-container {
+        padding-top: 35px;
+    }
+
+    .public-property-request-header h1 {
+        font-size: 34px;
+    }
+
+    .public-property-request-property {
+        padding: 23px 20px;
+    }
+
+    .public-property-request-property h2 {
+        font-size: 21px;
+    }
+
+    .public-property-request-property-meta {
+        grid-template-columns: 1fr;
+    }
+
+    .public-property-request-form-wrapper {
+        padding: 23px 18px;
+    }
+
+    .public-property-request-form-wrapper h2 {
+        font-size: 24px;
+    }
+
+    .public-property-request-success-actions {
+        flex-direction: column;
+    }
+
+    .public-property-request-success-primary,
+    .public-property-request-success-secondary {
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+}

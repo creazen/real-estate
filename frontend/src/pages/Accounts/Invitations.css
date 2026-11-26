@@ -1,0 +1,756 @@
+/* =========================================================
+   Invitations Page
+   ========================================================= */
+
+.invitations-page {
+    width: 100%;
+    max-width: 1440px;
+    margin: 0 auto;
+    padding: 32px;
+    box-sizing: border-box;
+}
+
+
+/* =========================================================
+   Header
+   ========================================================= */
+
+.invitations-header {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 24px;
+    margin-bottom: 32px;
+}
+
+.invitations-heading {
+    min-width: 0;
+}
+
+.invitations-eyebrow,
+.invitations-modal-eyebrow {
+    display: block;
+    margin-bottom: 8px;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    opacity: 0.55;
+}
+
+.invitations-heading h1 {
+    margin: 0;
+    font-size: 32px;
+    line-height: 1.15;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+}
+
+.invitations-heading p {
+    margin: 10px 0 0;
+    max-width: 620px;
+    font-size: 14px;
+    line-height: 1.7;
+    opacity: 0.62;
+}
+
+
+/* =========================================================
+   Buttons
+   ========================================================= */
+
+.invitations-primary-button,
+.invitations-secondary-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+    min-height: 44px;
+    padding: 0 18px;
+    border-radius: 10px;
+    border: 1px solid transparent;
+    font: inherit;
+    font-size: 13px;
+    font-weight: 650;
+    cursor: pointer;
+    transition:
+        transform 0.18s ease,
+        opacity 0.18s ease,
+        background-color 0.18s ease,
+        border-color 0.18s ease;
+}
+
+.invitations-primary-button {
+    background: #111;
+    color: #fff;
+    border-color: #111;
+    white-space: nowrap;
+}
+
+.invitations-primary-button:hover {
+    transform: translateY(-1px);
+    opacity: 0.9;
+}
+
+.invitations-primary-button:active {
+    transform: translateY(0);
+}
+
+.invitations-primary-button:disabled,
+.invitations-secondary-button:disabled {
+    cursor: not-allowed;
+    opacity: 0.5;
+    transform: none;
+}
+
+.invitations-button-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 18px;
+    height: 18px;
+    font-size: 18px;
+    line-height: 1;
+}
+
+.invitations-secondary-button {
+    background: transparent;
+    border-color: rgba(0, 0, 0, 0.12);
+    color: inherit;
+}
+
+.invitations-secondary-button:hover {
+    background: rgba(0, 0, 0, 0.035);
+}
+
+
+/* =========================================================
+   Alert
+   ========================================================= */
+
+.invitations-alert {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 24px;
+    padding: 13px 15px;
+    border: 1px solid rgba(180, 45, 45, 0.18);
+    border-radius: 10px;
+    background: rgba(180, 45, 45, 0.055);
+    color: #8f2d2d;
+    font-size: 13px;
+    line-height: 1.5;
+}
+
+.invitations-alert-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex: 0 0 auto;
+    width: 21px;
+    height: 21px;
+    border-radius: 50%;
+    background: rgba(180, 45, 45, 0.12);
+    font-size: 12px;
+    font-weight: 800;
+}
+
+
+/* =========================================================
+   Stats
+   ========================================================= */
+
+.invitations-stats {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 16px;
+    margin-bottom: 24px;
+}
+
+.invitations-stat-card {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    min-width: 0;
+    padding: 19px;
+    border: 1px solid rgba(0, 0, 0, 0.08);
+    border-radius: 14px;
+    background: #fff;
+    box-sizing: border-box;
+}
+
+.invitations-stat-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex: 0 0 auto;
+    width: 42px;
+    height: 42px;
+    border-radius: 11px;
+    background: rgba(0, 0, 0, 0.045);
+    font-size: 18px;
+    font-weight: 700;
+}
+.invitations-stat-card > div:last-child {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+}
+
+.invitations-stat-label {
+    margin-bottom: 4px;
+    font-size: 12px;
+    line-height: 1.4;
+    opacity: 0.55;
+}
+
+.invitations-stat-card strong {
+    font-size: 23px;
+    line-height: 1.1;
+    font-weight: 700;
+}
+
+
+/* =========================================================
+   Main Card
+   ========================================================= */
+
+.invitations-card {
+    overflow: hidden;
+    border: 1px solid rgba(0, 0, 0, 0.08);
+    border-radius: 16px;
+    background: #fff;
+}
+
+.invitations-card-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    min-height: 70px;
+    padding: 0 22px;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.07);
+}
+
+.invitations-card-header > div {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.invitations-card-header h2 {
+    margin: 0;
+    font-size: 15px;
+    font-weight: 700;
+}
+
+.invitations-card-header span {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 25px;
+    height: 23px;
+    padding: 0 7px;
+    border-radius: 999px;
+    background: rgba(0, 0, 0, 0.055);
+    font-size: 11px;
+    font-weight: 700;
+}
+
+
+/* =========================================================
+   Table
+   ========================================================= */
+
+.invitations-table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.invitations-table {
+    width: 100%;
+    min-width: 760px;
+    border-collapse: collapse;
+}
+
+.invitations-table th {
+    padding: 15px 22px;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.07);
+    background: rgba(0, 0, 0, 0.018);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    text-align: start;
+    text-transform: uppercase;
+    opacity: 0.5;
+    white-space: nowrap;
+}
+
+.invitations-table td {
+    padding: 17px 22px;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.055);
+    font-size: 13px;
+    vertical-align: middle;
+}
+
+.invitations-table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+.invitations-table tbody tr {
+    transition: background-color 0.15s ease;
+}
+
+.invitations-table tbody tr:hover {
+    background: rgba(0, 0, 0, 0.018);
+}
+
+
+/* =========================================================
+   Email
+   ========================================================= */
+
+.invitations-email {
+    display: flex;
+    align-items: center;
+    gap: 11px;
+    min-width: 220px;
+}
+
+.invitations-avatar {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex: 0 0 auto;
+    width: 34px;
+    height: 34px;
+    border-radius: 10px;
+    background: rgba(0, 0, 0, 0.055);
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.invitations-email > span {
+    overflow: hidden;
+    max-width: 280px;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.invitations-role {
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.invitations-date {
+    font-size: 12px;
+    opacity: 0.62;
+    white-space: nowrap;
+}
+
+
+/* =========================================================
+   Status
+   ========================================================= */
+
+.invitations-status {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 5px 9px;
+    border-radius: 999px;
+    font-size: 11px;
+    font-weight: 700;
+    line-height: 1.2;
+}
+
+.invitations-status::before {
+    content: "";
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: currentColor;
+}
+
+.invitations-status-pending {
+    background: rgba(160, 105, 20, 0.09);
+    color: #936319;
+}
+
+.invitations-status-used {
+    background: rgba(35, 120, 75, 0.09);
+    color: #28734b;
+}
+
+.invitations-status-expired {
+    background: rgba(150, 45, 45, 0.09);
+    color: #984242;
+}
+
+
+/* =========================================================
+   Actions
+   ========================================================= */
+
+.invitations-actions {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+}
+.invitations-icon-button {
+    min-height: 32px;
+    padding: 0 11px;
+    border: 1px solid rgba(0, 0, 0, 0.1);
+    border-radius: 8px;
+    background: transparent;
+    color: inherit;
+    font: inherit;
+    font-size: 11px;
+    font-weight: 650;
+    cursor: pointer;
+    transition:
+        background-color 0.15s ease,
+        border-color 0.15s ease;
+}
+
+.invitations-icon-button:hover {
+    background: rgba(0, 0, 0, 0.045);
+    border-color: rgba(0, 0, 0, 0.18);
+}
+
+
+/* =========================================================
+   Loading / Empty States
+   ========================================================= */
+
+.invitations-state {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 300px;
+    padding: 40px 24px;
+    text-align: center;
+}
+
+.invitations-state p {
+    margin: 14px 0 0;
+    font-size: 13px;
+    opacity: 0.55;
+}
+
+.invitations-state h3 {
+    margin: 15px 0 18px;
+    font-size: 14px;
+    font-weight: 650;
+}
+
+.invitations-spinner {
+    width: 28px;
+    height: 28px;
+    border: 2px solid rgba(0, 0, 0, 0.1);
+    border-top-color: #111;
+    border-radius: 50%;
+    animation: invitations-spin 0.75s linear infinite;
+}
+
+@keyframes invitations-spin {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+.invitations-empty-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 52px;
+    height: 52px;
+    border-radius: 14px;
+    background: rgba(0, 0, 0, 0.045);
+    font-size: 22px;
+}
+
+
+/* =========================================================
+   Modal
+   ========================================================= */
+
+.invitations-modal-overlay {
+    position: fixed;
+    inset: 0;
+    z-index: 1000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 24px;
+    background: rgba(0, 0, 0, 0.42);
+    backdrop-filter: blur(5px);
+}
+
+.invitations-modal {
+    width: 100%;
+    max-width: 520px;
+    max-height: calc(100vh - 48px);
+    overflow-y: auto;
+    border: 1px solid rgba(0, 0, 0, 0.09);
+    border-radius: 18px;
+    background: #fff;
+    box-shadow: 0 24px 70px rgba(0, 0, 0, 0.18);
+}
+
+.invitations-modal-header {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 20px;
+    padding: 24px 24px 20px;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.07);
+}
+
+.invitations-modal-header h2 {
+    margin: 0;
+    font-size: 20px;
+    font-weight: 700;
+}
+
+.invitations-modal-close {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex: 0 0 auto;
+    width: 34px;
+    height: 34px;
+    border: 1px solid rgba(0, 0, 0, 0.08);
+    border-radius: 9px;
+    background: transparent;
+    color: inherit;
+    font: inherit;
+    font-size: 21px;
+    line-height: 1;
+    cursor: pointer;
+    transition:
+        background-color 0.15s ease,
+        opacity 0.15s ease;
+}
+
+.invitations-modal-close:hover {
+    background: rgba(0, 0, 0, 0.045);
+}
+
+.invitations-modal-close:disabled {
+    cursor: not-allowed;
+    opacity: 0.45;
+}
+
+
+/* =========================================================
+   Form
+   ========================================================= */
+
+.invitations-form {
+    padding: 24px;
+}
+
+.invitations-form-group {
+    margin-bottom: 19px;
+}
+
+.invitations-form-group:last-of-type {
+    margin-bottom: 0;
+}
+
+.invitations-form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.invitations-form-group input,
+.invitations-form-group select {
+    width: 100%;
+    height: 44px;
+    box-sizing: border-box;
+    padding: 0 13px;
+    border: 1px solid rgba(0, 0, 0, 0.12);
+    border-radius: 9px;
+    outline: none;
+    background: #fff;
+    color: inherit;
+    font: inherit;
+    font-size: 13px;
+    transition:
+        border-color 0.15s ease,
+        box-shadow 0.15s ease;
+}
+
+.invitations-form-group input::placeholder {
+    opacity: 0.4;
+}
+.invitations-form-group input:focus,
+.invitations-form-group select:focus {
+    border-color: rgba(0, 0, 0, 0.4);
+    box-shadow: 0 0 0 3px rgba(0, 0, 0, 0.045);
+}
+
+.invitations-form-group input:disabled,
+.invitations-form-group select:disabled {
+    cursor: not-allowed;
+    opacity: 0.55;
+}
+
+
+/* =========================================================
+   Modal Footer
+   ========================================================= */
+
+.invitations-modal-footer {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 10px;
+    margin-top: 26px;
+    padding-top: 20px;
+    border-top: 1px solid rgba(0, 0, 0, 0.07);
+}
+
+
+/* =========================================================
+   RTL
+   ========================================================= */
+
+html[dir="rtl"] .invitations-heading h1,
+html[dir="rtl"] .invitations-heading p,
+html[dir="rtl"] .invitations-card,
+html[dir="rtl"] .invitations-modal {
+    text-align: right;
+}
+
+html[dir="rtl"] .invitations-table th,
+html[dir="rtl"] .invitations-table td {
+    text-align: right;
+}
+
+html[dir="rtl"] .invitations-modal-footer {
+    justify-content: flex-start;
+}
+
+html[dir="rtl"] .invitations-email {
+    flex-direction: row;
+}
+
+
+/* =========================================================
+   Responsive
+   ========================================================= */
+
+@media (max-width: 1100px) {
+    .invitations-stats {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+
+@media (max-width: 760px) {
+    .invitations-page {
+        padding: 22px 16px;
+    }
+
+    .invitations-header {
+        align-items: stretch;
+        flex-direction: column;
+        gap: 18px;
+        margin-bottom: 24px;
+    }
+
+    .invitations-heading h1 {
+        font-size: 27px;
+    }
+
+    .invitations-primary-button {
+        width: 100%;
+    }
+
+    .invitations-stats {
+        grid-template-columns: 1fr 1fr;
+        gap: 10px;
+    }
+
+    .invitations-stat-card {
+        padding: 14px;
+    }
+
+    .invitations-stat-icon {
+        width: 36px;
+        height: 36px;
+        border-radius: 9px;
+        font-size: 15px;
+    }
+
+    .invitations-stat-card strong {
+        font-size: 20px;
+    }
+
+    .invitations-card-header {
+        min-height: 62px;
+        padding: 0 16px;
+    }
+
+    .invitations-modal-overlay {
+        align-items: flex-end;
+        padding: 0;
+    }
+
+    .invitations-modal {
+        max-width: none;
+        max-height: calc(100vh - 20px);
+        border-radius: 18px 18px 0 0;
+    }
+
+    .invitations-modal-header,
+    .invitations-form {
+        padding-left: 18px;
+        padding-right: 18px;
+    }
+
+    .invitations-modal-footer {
+        flex-direction: column-reverse;
+    }
+
+    .invitations-modal-footer button {
+        width: 100%;
+    }
+}
+
+
+@media (max-width: 480px) {
+    .invitations-page {
+        padding: 18px 12px;
+    }
+
+    .invitations-stats {
+        grid-template-columns: 1fr;
+    }
+
+    .invitations-heading h1 {
+        font-size: 24px;
+    }
+
+    .invitations-heading p {
+        font-size: 13px;
+    }
+
+    .invitations-alert {
+        align-items: flex-start;
+    }
+
+    .invitations-modal-header {
+        padding-top: 20px;
+        padding-bottom: 18px;
+    }
+
+    .invitations-form {
+        padding-top: 20px;
+        padding-bottom: 20px;
+    }
+}

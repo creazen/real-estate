@@ -1,0 +1,292 @@
+.admin-login-page {
+min-height: 100vh;
+display: flex;
+align-items: center;
+justify-content: center;
+padding: 40px 24px;
+background: #f7f7f5;
+color: #111111;
+}
+
+/* ==========================================
+Card
+========================================== */
+
+.admin-login-card {
+width: 100%;
+max-width: 430px;
+padding: 42px;
+background: #ffffff;
+border: 1px solid #e5e5e2;
+border-radius: 20px;
+box-shadow: 0 18px 50px rgba(0, 0, 0, 0.06);
+}
+
+/* ==========================================
+Header
+========================================== */
+
+.admin-login-card h1 {
+margin: 0 0 10px;
+font-size: 32px;
+line-height: 1.15;
+font-weight: 700;
+letter-spacing: -0.025em;
+}
+
+.admin-login-subtitle {
+margin: 0 0 30px;
+color: #6b6b67;
+font-size: 14px;
+line-height: 1.7;
+}
+
+/* ==========================================
+Error
+========================================== */
+
+.admin-login-error {
+margin-bottom: 20px;
+padding: 13px 14px;
+border: 1px solid #e2d7d7;
+border-radius: 10px;
+background: #faf7f7;
+color: #7a2929;
+font-size: 13px;
+line-height: 1.6;
+}
+
+/* ==========================================
+Form
+========================================== */
+
+.admin-login-card form {
+display: flex;
+flex-direction: column;
+gap: 20px;
+}
+
+.admin-login-field {
+display: flex;
+flex-direction: column;
+gap: 8px;
+}
+
+.admin-login-field label {
+color: #252525;
+font-size: 13px;
+font-weight: 600;
+}
+
+.admin-login-field input {
+width: 100%;
+min-height: 48px;
+box-sizing: border-box;
+padding: 0 14px;
+border: 1px solid #ddddda;
+border-radius: 10px;
+background: #ffffff;
+color: #171717;
+font-family: inherit;
+font-size: 14px;
+outline: none;
+transition:
+border-color 0.2s ease,
+box-shadow 0.2s ease;
+}
+
+.admin-login-field input:hover {
+border-color: #c8c8c3;
+}
+
+.admin-login-field input:focus {
+border-color: #111111;
+box-shadow: 0 0 0 3px rgba(17, 17, 17, 0.06);
+}
+
+.admin-login-field input::placeholder {
+color: #a0a09b;
+}
+
+/* ==========================================
+Password
+========================================== */
+
+.admin-login-password-wrapper {
+position: relative;
+}
+
+.admin-login-password-wrapper input {
+padding-right: 48px;
+}
+
+.admin-login-password-toggle {
+position: absolute;
+top: 50%;
+right: 12px;
+
+width: 28px;
+height: 28px;
+
+display: flex;
+align-items: center;
+justify-content: center;
+
+padding: 0;
+border: none;
+background: transparent;
+color: #777772;
+
+cursor: pointer;
+transform: translateY(-50%);
+
+transition:
+    color 0.2s ease,
+    background 0.2s ease;
+
+}
+
+.admin-login-password-toggle:hover {
+color: #111111;
+}
+
+.admin-login-password-toggle:focus-visible {
+outline: 2px solid rgba(17, 17, 17, 0.18);
+outline-offset: 2px;
+border-radius: 6px;
+}
+
+.admin-login-password-toggle svg {
+width: 19px;
+height: 19px;
+display: block;
+}
+
+/* ==========================================
+Submit
+========================================== */
+
+.admin-login-card form > button[type="submit"] {
+width: 100%;
+min-height: 50px;
+margin-top: 4px;
+
+border: 1px solid #111111;
+border-radius: 10px;
+
+background: #111111;
+color: #ffffff;
+
+font-family: inherit;
+font-size: 14px;
+font-weight: 700;
+
+cursor: pointer;
+
+transition:
+    background 0.2s ease,
+    border-color 0.2s ease,
+    transform 0.2s ease,
+    opacity 0.2s ease;
+
+}
+
+.admin-login-card form > button[type="submit"]:hover:not(:disabled) {
+background: #292929;
+border-color: #292929;
+}
+
+.admin-login-card form > button[type="submit"]:active:not(:disabled) {
+transform: translateY(1px);
+}
+
+.admin-login-card form > button[type="submit"]:focus-visible {
+outline: 3px solid rgba(17, 17, 17, 0.15);
+outline-offset: 2px;
+}
+
+.admin-login-card form > button[type="submit"]:disabled {
+opacity: 0.55;
+cursor: not-allowed;
+}
+
+/* ==========================================
+Forgot Password
+========================================== */
+
+.admin-login-forgot {
+margin-top: 24px;
+text-align: center;
+}
+
+.admin-login-forgot a {
+color: #555550;
+font-size: 13px;
+font-weight: 600;
+text-decoration: none;
+
+transition: color 0.2s ease;
+
+}
+
+.admin-login-forgot a:hover {
+color: #111111;
+text-decoration: underline;
+text-underline-offset: 3px;
+}
+/* ==========================================
+RTL
+========================================== */
+
+html[dir="rtl"] .admin-login-password-wrapper input {
+padding-right: 14px;
+padding-left: 48px;
+}
+
+html[dir="rtl"] .admin-login-password-toggle {
+right: auto;
+left: 12px;
+}
+
+/* ==========================================
+Responsive
+========================================== */
+
+@media (max-width: 760px) {
+.admin-login-page {
+padding: 24px 16px;
+align-items: flex-start;
+}
+
+.admin-login-card {
+    margin-top: 20px;
+    padding: 32px 26px;
+    border-radius: 16px;
+}
+
+.admin-login-card h1 {
+    font-size: 28px;
+}
+
+}
+
+@media (max-width: 480px) {
+.admin-login-page {
+padding: 16px 12px;
+}
+
+.admin-login-card {
+    margin-top: 10px;
+    padding: 26px 20px;
+    border-radius: 14px;
+}
+
+.admin-login-card h1 {
+    font-size: 25px;
+}
+
+.admin-login-subtitle {
+    margin-bottom: 24px;
+}
+
+}

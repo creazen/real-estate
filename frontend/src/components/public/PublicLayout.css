@@ -1,0 +1,562 @@
+.public-layout {
+    width: 100%;
+    min-height: 100vh;
+
+    display: flex;
+    flex-direction: column;
+
+    box-sizing: border-box;
+
+    background: #f7f7f5;
+    color: #111827;
+}
+
+
+/* =========================================
+   HEADER
+========================================= */
+
+.public-header {
+    width: 100%;
+
+    background: #f7f7f5;
+
+    border-bottom: 1px solid #e5e7eb;
+
+    box-sizing: border-box;
+}
+
+.public-header-container {
+    width: 100%;
+    max-width: 1200px;
+
+    min-height: 82px;
+
+    margin: 0 auto;
+    padding: 0 24px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 30px;
+
+    box-sizing: border-box;
+}
+
+
+/* =========================================
+   LOGO
+========================================= */
+
+.public-logo {
+    flex-shrink: 0;
+
+    display: inline-flex;
+    align-items: center;
+
+    text-decoration: none;
+    color: inherit;
+}
+
+.public-logo-default {
+    display: inline-flex;
+    align-items: center;
+
+    gap: 10px;
+}
+
+.public-logo-mark {
+    width: 34px;
+    height: 34px;
+
+    position: relative;
+
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    border: 2px solid #111827;
+
+    box-sizing: border-box;
+}
+
+.public-logo-mark::before,
+.public-logo-mark::after,
+.public-logo-mark span {
+    content: "";
+
+    position: absolute;
+
+    background: #111827;
+}
+
+.public-logo-mark::before {
+    width: 2px;
+    height: 22px;
+
+    left: 10px;
+    top: 4px;
+}
+
+.public-logo-mark::after {
+    width: 2px;
+    height: 22px;
+
+    right: 10px;
+    top: 4px;
+}
+
+.public-logo-mark span {
+    width: 16px;
+    height: 2px;
+
+    left: 7px;
+    top: 15px;
+}
+
+.public-logo-text {
+    display: flex;
+    flex-direction: column;
+
+    line-height: 1;
+}
+
+.public-logo-text strong {
+    color: #111827;
+
+    font-size: 17px;
+    font-weight: 800;
+
+    letter-spacing: 0.08em;
+}
+
+.public-logo-text small {
+    margin-top: 4px;
+
+    color: #6b7280;
+
+    font-size: 8px;
+    font-weight: 500;
+
+    letter-spacing: 0.18em;
+
+    text-transform: uppercase;
+}
+
+.public-custom-logo {
+    max-width: 150px;
+    max-height: 52px;
+
+    width: auto;
+    height: auto;
+
+    display: block;
+
+    object-fit: contain;
+}
+
+
+/* =========================================
+   NAVIGATION
+========================================= */
+
+.public-nav {
+    min-width: 0;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    gap: 30px;
+}
+
+.public-nav a {
+    position: relative;
+
+    padding: 8px 0;
+
+    color: #4b5563;
+
+    font-size: 14px;
+    font-weight: 500;
+
+    line-height: 1.4;
+
+    text-decoration: none;
+
+    white-space: nowrap;
+
+    transition:
+        color 0.2s ease;
+}
+
+.public-nav a::after {
+    content: "";
+
+    position: absolute;
+
+    left: 0;
+    right: 0;
+    bottom: 1px;
+
+    height: 1px;
+
+    background: #111827;
+
+    transform: scaleX(0);
+
+    transform-origin: center;
+
+    transition:
+        transform 0.2s ease;
+}
+
+.public-nav a:hover {
+    color: #111827;
+}
+
+.public-nav a:hover::after {
+    transform: scaleX(1);
+}
+
+.public-nav a.active {
+    color: #111827;
+}
+
+.public-nav a.active::after {
+    transform: scaleX(1);
+}
+
+
+/* =========================================
+   LANGUAGE
+========================================= */
+
+.public-language {
+    flex-shrink: 0;
+
+    min-height: 38px;
+
+    padding: 0 13px;
+
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    border: 1px solid #e5e7eb;
+    border-radius: 8px;
+
+    background: #f7f7f5;
+    color: #374151;
+
+    font-size: 13px;
+    font-weight: 500;
+
+    cursor: pointer;
+
+    transition:
+        background 0.2s ease,
+        border-color 0.2s ease,
+        color 0.2s ease;
+}
+
+.public-language:hover {
+    background: #ffffff;
+
+    border-color: #d1d5db;
+
+    color: #111827;
+}
+
+
+/* =========================================
+   CONTENT
+========================================= */
+
+.public-content {
+    width: 100%;
+
+    flex: 1;
+
+    box-sizing: border-box;
+
+    background: #ffffff;
+}
+/* =========================================
+   FOOTER
+========================================= */
+
+.public-footer {
+    width: 100%;
+
+    margin-top: auto;
+
+    border-top: 1px solid #e5e7eb;
+
+    background: #f7f7f5;
+
+    box-sizing: border-box;
+}
+
+.public-footer-container {
+    width: 100%;
+    max-width: 1200px;
+
+    margin: 0 auto;
+
+    padding: 50px 24px;
+
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+
+    gap: 40px;
+
+    box-sizing: border-box;
+}
+
+
+/* =========================================
+   FOOTER BRAND
+========================================= */
+
+.public-footer-brand {
+    min-width: 0;
+}
+
+.public-footer-brand p {
+    max-width: 420px;
+
+    margin: 18px 0 0;
+
+    color: #6b7280;
+
+    font-size: 14px;
+
+    line-height: 1.8;
+}
+
+
+/* =========================================
+   SOCIAL
+========================================= */
+
+.public-footer-social {
+    flex-shrink: 0;
+
+    display: flex;
+    align-items: center;
+
+    gap: 10px;
+}
+
+.public-footer-social a {
+    width: 38px;
+    height: 38px;
+
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    border: 1px solid #e5e7eb;
+    border-radius: 50%;
+
+    background: #f7f7f5;
+    color: #4b5563;
+
+    font-size: 16px;
+
+    text-decoration: none;
+
+    transition:
+        background 0.2s ease,
+        border-color 0.2s ease,
+        color 0.2s ease,
+        transform 0.2s ease;
+}
+
+.public-footer-social a:hover {
+    background: #ffffff;
+
+    border-color: #d1d5db;
+
+    color: #111827;
+
+    transform: translateY(-2px);
+}
+
+
+/* =========================================
+   RTL
+========================================= */
+
+[dir="rtl"] .public-layout {
+    direction: rtl;
+}
+
+[dir="rtl"] .public-header-container {
+    direction: rtl;
+}
+
+[dir="rtl"] .public-nav {
+    direction: rtl;
+}
+
+[dir="rtl"] .public-footer-container {
+    direction: rtl;
+}
+
+[dir="rtl"] .public-footer-brand {
+    text-align: right;
+}
+
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 900px) {
+
+    .public-header-container {
+        gap: 20px;
+    }
+
+    .public-nav {
+        gap: 20px;
+    }
+
+    .public-nav a {
+        font-size: 13px;
+    }
+
+    .public-footer-container {
+        padding-top: 42px;
+        padding-bottom: 42px;
+    }
+}
+
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 700px) {
+
+    .public-header-container {
+        min-height: 70px;
+
+        padding: 0 18px;
+
+        gap: 14px;
+    }
+
+    .public-nav {
+        order: 3;
+
+        width: 100%;
+
+        padding: 12px 0 14px;
+
+        justify-content: flex-start;
+
+        gap: 22px;
+
+        overflow-x: auto;
+
+        scrollbar-width: none;
+    }
+
+    .public-nav::-webkit-scrollbar {
+        display: none;
+    }
+
+    .public-header-container {
+        flex-wrap: wrap;
+    }
+
+    .public-logo {
+        margin-right: auto;
+    }
+
+    .public-language {
+        min-height: 34px;
+
+        padding: 0 10px;
+
+        font-size: 12px;
+    }
+
+    .public-custom-logo {
+        max-width: 120px;
+        max-height: 42px;
+    }
+
+    .public-nav a {
+        flex-shrink: 0;
+
+        padding: 4px 0;
+
+        font-size: 13px;
+    }
+
+    .public-footer-container {
+        padding: 40px 18px;
+
+        flex-direction: column;
+
+        align-items: flex-start;
+
+        gap: 28px;
+    }
+
+    .public-footer-social {
+        width: 100%;
+    }
+
+    [dir="rtl"] .public-footer-container {
+        align-items: flex-start;
+    }
+
+    [dir="rtl"] .public-footer-brand {
+        text-align: right;
+    }
+}
+
+
+/* =========================================
+   SMALL MOBILE
+========================================= */
+
+@media (max-width: 400px) {
+
+    .public-header-container {
+        padding-left: 14px;
+        padding-right: 14px;
+    }
+
+    .public-logo-text strong {
+        font-size: 15px;
+    }
+
+    .public-logo-text small {
+        font-size: 7px;
+    }
+
+    .public-logo-mark {
+        width: 30px;
+        height: 30px;
+    }
+.public-language {
+        padding: 0 8px;
+    }
+
+    .public-nav {
+        gap: 18px;
+    }
+
+    .public-footer-container {
+        padding-left: 14px;
+        padding-right: 14px;
+    }
+}
